@@ -19,10 +19,11 @@ Una extensión de Chrome que resuelve automáticamente los captchas alfanuméric
 
 ### Instalación manual
 1. Descarga o clona este repositorio
-2. Abre Chrome y ve a `chrome://extensions/`
-3. Activa el "Modo desarrollador" en la esquina superior derecha
-4. Haz clic en "Cargar extensión sin empaquetar"
-5. Selecciona la carpeta de la extensión
+2. Descomprime el codigo en una carpeta de tu PC.
+3. Abre Chrome y ve a `chrome://extensions/`
+4. Activa el "Modo desarrollador" en la esquina superior derecha
+5. Haz clic en "Cargar extensión sin empaquetar"
+6. Selecciona la carpeta de la extensión
 
 ## ⚙️ Configuración
 
