@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "UPAO Captcha Solver",
+  "version": "1.0.0",
+  "description": "Solución automática de captchas para el campus virtual UPAO usando OCR.space",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://campusvirtual.upao.edu.pe/*",
+    "https://api.ocr.space/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://campusvirtual.upao.edu.pe/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UPAO Captcha Solver"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
